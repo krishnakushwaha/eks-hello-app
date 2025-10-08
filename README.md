@@ -1,5 +1,7 @@
 # AWS EKS with Private Application Deployment
 
+![EKS Application Title](images/title.jpg)
+
 ## Architecture Overview
 
 ### AWS Resources Created via Terraform
