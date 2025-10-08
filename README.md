@@ -1,6 +1,6 @@
 # AWS EKS with Private Application Deployment
 
-![EKS Application Title](images/title.jpg)
+![EKS Application Title](images/title.jpeg)
 
 ## Architecture Overview
 
