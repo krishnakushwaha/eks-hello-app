@@ -1,0 +1,17 @@
+# Node modules and dependencies
+node_modules
+npm-debug.log
+
+# Version control
+.git
+.gitignore
+
+# Environment files
+.env
+.env.*
+
+# Development files
+*.md
+.npmrc
+.DS_Store
+*.log

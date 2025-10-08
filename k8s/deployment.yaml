@@ -1,0 +1,27 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: hello-krishna
+  namespace: default
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: hello-krishna
+  template:
+    metadata:
+      labels:
+        app: hello-krishna
+    spec:
+      containers:
+      - name: hello-krishna
+        image: 460644413995.dkr.ecr.us-west-2.amazonaws.com/hello-krishna:latest
+        ports:
+        - containerPort: 3000
+        resources:
+          requests:
+            memory: "64Mi"
+            cpu: "250m"
+          limits:
+            memory: "128Mi"
+            cpu: "500m"
